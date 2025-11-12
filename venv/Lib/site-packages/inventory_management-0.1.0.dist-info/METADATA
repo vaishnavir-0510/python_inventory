@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: inventory_management
+Version: 0.1.0
+Requires-Python: >=3.8
+Requires-Dist: python-dateutil>=2.8.2
+Requires-Dist: PyQt6>=6.4.0
+Requires-Dist: fastapi>=0.95.0
+Requires-Dist: uvicorn>=0.21.1
+Requires-Dist: pydantic>=1.10.7
+Requires-Dist: python-multipart>=0.0.6
+Dynamic: requires-dist
+Dynamic: requires-python

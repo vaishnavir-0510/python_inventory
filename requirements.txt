@@ -1,0 +1,19 @@
+# Core Dependencies
+python-dateutil>=2.8.2
+PyQt6>=6.4.0
+PyQt6-Qt6>=6.4.0
+PyQt6-sip>=13.4.0
+
+# API Dependencies
+fastapi>=0.95.0
+uvicorn>=0.21.1
+pydantic>=1.10.7
+python-multipart>=0.0.6
+
+# Development Dependencies
+pytest>=7.3.1
+pytest-cov>=4.0.0
+black>=23.3.0
+isort>=5.12.0
+flake8>=6.0.0
+mypy>=1.2.0
